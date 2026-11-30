@@ -21,5 +21,10 @@ class demo{
     void fun1(){
         System.out.println("Connection 2 established");
         Scanner scan = new Scanner(System.in);
+
+        System.out.println("Enter the numerator:");
+        int a = scan.nextInt();
+        System.out.println("Enter the denominator:");
+        int b = scan.nextInt();
     }
 }
