@@ -35,5 +35,6 @@ class demo{
             System.out.println("Error: Division by zero is not allowed.");
             throw e; // Re-throwing the exception to the main mathod
         }
+        System.out.println("Connection 2 is terminated");
     }
 }
